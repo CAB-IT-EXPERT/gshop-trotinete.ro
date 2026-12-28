@@ -1,0 +1,13 @@
+{
+  "name": "G-Shop",
+  "domain": "https://gshop-trotinete.ro",
+  "phoneDisplay": "0735 046 534",
+  "phoneE164": "+40735046534",
+  "whatsappNumber": "40735046534",
+  "areas": ["București · Sector 1", "București · Sector 2", "București · Sector 3", "București · Sector 4", "București · Sector 5", "București · Sector 6", "Voluntari", "Chiajna", "Bragadiru", "Popești-Leordeni", "Pantelimon", "Altă localitate din Ilfov", "Nu sunt sigur"],
+  "analytics": {
+    "provider": "google-tag-manager",
+    "containerId": "GTM-TBN8GHPD",
+    "measurementId": "G-RKMP0M3Z5P"
+  }
+}

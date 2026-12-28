@@ -1,0 +1,14 @@
+/.brief-source/
+/.openai/
+/reports/*
+!/reports/.gitkeep
+/hosting/remote.*
+/dist/.htaccess
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.log
+__pycache__/
+node_modules/

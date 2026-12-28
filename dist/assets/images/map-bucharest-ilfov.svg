@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 430" role="img" aria-labelledby="title desc">
+  <title id="title">București și Ilfov</title>
+  <desc id="desc">Ilustrație decorativă, fără precizie geografică, a ariei deservite.</desc>
+  <defs>
+    <linearGradient id="mapFill" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d8e8ff"/><stop offset="1" stop-color="#b8d4fb"/></linearGradient>
+    <radialGradient id="centerFill"><stop stop-color="#fff"/><stop offset="1" stop-color="#e8f2ff"/></radialGradient>
+  </defs>
+  <path d="M88 178 62 135l39-35 45 5 24-47 50 12 36-29 45 31 38-21 34 36 48-1 17 47 51 21-11 50 35 37-34 39 3 49-51 9-25 45-47-15-40 30-36-32-50 18-24-43-50-4-8-49-43-28 25-47z" fill="url(#mapFill)" stroke="#fff" stroke-width="4"/>
+  <circle cx="280" cy="220" r="132" fill="none" stroke="#fff" stroke-width="2" opacity=".55"/>
+  <circle cx="280" cy="220" r="92" fill="url(#centerFill)" stroke="#fff" stroke-width="3"/>
+  <circle cx="280" cy="220" r="52" fill="none" stroke="#7eb0f6" stroke-width="2" stroke-dasharray="5 8" opacity=".7"/>
+  <g fill="none" stroke="#fff" stroke-width="2" opacity=".8"><path d="M280 88v264M148 220h264M186 126l188 188M374 126 186 314"/><path d="M116 177c65 34 119 30 164 43 43 12 92 38 166 34M137 273c58-34 96-39 143-53 61-18 93-40 151-77"/></g>
+  <g transform="translate(280 190)" fill="#0b66e6"><path d="M0-48c-25 0-45 20-45 45 0 34 45 75 45 75S45 31 45-3c0-25-20-45-45-45z"/><circle cx="0" cy="-4" r="15" fill="#fff"/></g>
+  <text x="280" y="294" text-anchor="middle" fill="#0b57d0" font-family="Arial, sans-serif" font-size="25" font-weight="700">București</text>
+  <text x="280" y="322" text-anchor="middle" fill="#0b57d0" font-family="Arial, sans-serif" font-size="21" font-weight="700">și Ilfov</text>
+  <g fill="#0b57d0" opacity=".65"><circle cx="135" cy="128" r="7"/><circle cx="427" cy="152" r="7"/><circle cx="425" cy="301" r="7"/><circle cx="142" cy="311" r="7"/></g>
+</svg>

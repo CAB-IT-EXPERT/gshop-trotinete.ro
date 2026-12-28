@@ -1,0 +1,40 @@
+# G-Shop
+
+> G-Shop primește solicitări pentru diagnoză și reparații de trotinete electrice de la clienți din București și Ilfov.
+
+Site-ul este în limba română. Contactul se face prin telefon, WhatsApp sau formularul care pregătește un mesaj WhatsApp.
+
+## Contact
+
+- Telefon: 0735 046 534
+- WhatsApp: https://wa.me/40735046534
+- [Pagina de contact](https://gshop-trotinete.ro/contact/)
+
+## Servicii
+
+- [Diagnoză trotinete electrice](https://gshop-trotinete.ro/servicii/diagnoza-trotinete-electrice/)
+- [Schimb anvelope și camere](https://gshop-trotinete.ro/servicii/schimb-anvelope-camere-trotinete/)
+- [Reparații frâne și reglaje](https://gshop-trotinete.ro/servicii/reparatii-frane-trotinete/)
+- [Probleme cu bateria și încărcarea](https://gshop-trotinete.ro/servicii/baterii-incarcare-trotinete/)
+- [Controler și display](https://gshop-trotinete.ro/servicii/controler-display-trotinete/)
+- [Revizie pentru trotinete electrice](https://gshop-trotinete.ro/servicii/revizie-trotinete-electrice/)
+- [Toate serviciile](https://gshop-trotinete.ro/servicii/)
+
+## Zone
+
+- [București și localități din Ilfov](https://gshop-trotinete.ro/zone-acoperite/)
+- Sunt menționate sectoarele 1–6, Voluntari, Chiajna, Bragadiru, Popești-Leordeni și Pantelimon.
+
+## Precizări factuale
+
+- Compatibilitatea intervenției și a pieselor se confirmă după marca și modelul exact.
+- Costul, durata și disponibilitatea pieselor se comunică după clarificarea problemei.
+- Menționarea unei zone nu înseamnă automat deplasare, ridicare sau programare confirmată.
+- Adresa de predare, programul și eventualele garanții nu trebuie deduse dacă nu sunt publicate explicit.
+- Mesajul WhatsApp este verificat și trimis de utilizator; formularul nu confirmă automat o programare.
+
+## Resurse
+
+- [Pagina principală](https://gshop-trotinete.ro/)
+- [Informații complete pentru sisteme AI](https://gshop-trotinete.ro/llms-full.txt)
+- [Sitemap XML](https://gshop-trotinete.ro/sitemap.xml)
